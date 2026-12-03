@@ -1,15 +1,15 @@
 # DFIR Görüntüleyici
 
-Adli bilişim ve olay müdahalesi (DFIR) çıktılarını — **Hayabusa, EvtxECmd, MFTECmd ($MFT / $J), IIS, Apache/Nginx ve diğer loglar** — tarayıcıda hızlıca okumak, filtrelemek ve rapora aktarmak için tek dosyalık, kurulum gerektirmeyen bir görüntüleyicidir.
+Adli bilişim ve olay müdahalesi (DFIR) çıktılarını [Hayabusa, EvtxECmd, MFTECmd ($MFT / $J), IIS, Apache/Nginx ve diğer loglar] tarayıcıda hızlıca okumak, filtrelemek ve rapora aktarmak için tek dosyalık, kurulum gerektirmeyen bir görüntüleyicidir.
 
 ---
 
 ## Özellikler
 
-- **Kurulum Yok, Bağımlılık Yok:** Tek bir HTML dosyası. İnternet bağlantısı gerekmez; ağdan izole analiz makinelerinde çalışır.
-- **Veri Yerelde Kalır:** Dosyalar yalnızca tarayıcıda işlenir, hiçbir sunucuya gönderilmez.
-- **Büyük Dosyalar:** 256 MB üstü dosyalar disk tabanlı modda açılır. Veri belleğe alınmaz, filtreler birden fazla çekirdekte paralel taranır.
-- **Özelleştirilebilir Arayüz:** Koyu / açık tema, ayarlanabilir yazı boyutu...
+- Kurulum Yok, Bağımlılık Yok: Tek bir HTML dosyası. İnternet bağlantısı gerekmez; ağdan izole analiz makinelerinde çalışır.
+- Veri Yerelde Kalır: Dosyalar yalnızca tarayıcıda işlenir, hiçbir sunucuya gönderilmez.
+- Büyük Dosyalar: 256 MB üstü dosyalar disk tabanlı modda açılır. Veri belleğe alınmaz, filtreler birden fazla çekirdekte paralel taranır.
+- Özelleştirilebilir Arayüz: Koyu / açık tema, ayarlanabilir yazı boyutu...
 
 ## Kullanım
 
@@ -69,7 +69,7 @@ Word ve PDF için satır sınırı vardır (en fazla 50.000).
 
 ## Bağımlılıklar
 
-**Yok.** Çalışma zamanında hiçbir paket, kütüphane ya da sunucu gerekmez; bu yüzden `requirements.txt` bulunmaz. Sayfa harici script, stil dosyası veya yazı tipi yüklemez.
+Çalışma hiçbir paket, kütüphane ya da sunucu gerekmez; bu yüzden `requirements.txt` bulunmaz. Sayfa harici script, stil dosyası veya yazı tipi yüklemez.
 
 ## Gizlilik
 
