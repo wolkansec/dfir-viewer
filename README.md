@@ -1,6 +1,6 @@
 # DFIR Görüntüleyici
 
-Adli bilişim ve olay müdahalesi (DFIR) çıktılarını [Hayabusa, EvtxECmd, MFTECmd ($MFT / $J), IIS, Apache/Nginx ve diğer loglar] tarayıcıda hızlıca okumak, filtrelemek ve rapora aktarmak için tek dosyalık, kurulum gerektirmeyen bir görüntüleyicidir.
+Adli bilişim ve olay müdahalesi çıktılarını (Hayabusa, Event Logs, MFT, USN Journal, IIS, Apache/Nginx ve diğer loglar) tarayıcıda hızlıca okumak, filtrelemek ve rapora aktarmak için tek dosyalık, kurulum gerektirmeyen bir görüntüleyicidir.
 
 ---
 
